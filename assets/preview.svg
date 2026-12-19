@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="390" viewBox="0 0 820 390">
+  <rect width="820" height="390" rx="12" fill="#12141a"/>
+  <rect x="0" y="0" width="820" height="36" rx="12" fill="#1b1f29"/>
+  <rect x="0" y="24" width="820" height="12" fill="#1b1f29"/>
+  <circle cx="22" cy="18" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="18" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="18" r="6" fill="#27c93f"/>
+  <text x="410" y="23" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">glyphfield v0.1.0 — Physics Typography Playground</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" xml:space="preserve">
+    <text x="20" y="64" fill="#58a6ff" font-weight="bold"> GLYPHFIELD </text>
+    <text x="120" y="64" fill="#8b949e">v0.1.0  | </text>
+    <text x="200" y="64" fill="#f0c674" font-weight="bold">[1:Playground]</text>
+    <text x="320" y="64" fill="#8b949e">  2:Inspector   3:Kerning   4:Font/Bench  | </text>
+    <text x="675" y="64" fill="#7ee787">Obsidian</text>
+    <text x="20" y="82" fill="#30363d">========================================================================================</text>
+
+    <text x="20" y="102" fill="#30363d">|                                                                                      |</text>
+    <text x="20" y="120" fill="#e6edf3">|     <tspan fill="#f0c674" font-weight="bold">##</tspan>    ##  ##                 ##    #####                                         |</text>
+    <text x="20" y="138" fill="#e6edf3">|    <tspan fill="#f0c674" font-weight="bold">####</tspan>   ##  ##   ##   ######  ####   ##  ##                                        |</text>
+    <text x="20" y="156" fill="#e6edf3">|   <tspan fill="#f0c674" font-weight="bold">##  ##</tspan>  ##  ##  ####    ##   ##  ##  ##  ##                                        |</text>
+    <text x="20" y="174" fill="#e6edf3">|   <tspan fill="#f0c674" font-weight="bold">##  ##</tspan>  ##  ## ##  ##   ##   ##  ##  #####                                         |</text>
+    <text x="20" y="192" fill="#e6edf3">|   <tspan fill="#f0c674" font-weight="bold">######</tspan>  ##  ## ##  ##   ##   ######  ####                                          |</text>
+    <text x="20" y="210" fill="#e6edf3">|   <tspan fill="#f0c674" font-weight="bold">##  ##</tspan>   ####  ######   ##   ##  ##  ## ##                                         |</text>
+    <text x="20" y="228" fill="#e6edf3">|   <tspan fill="#f0c674" font-weight="bold">##  ##</tspan>    ##   ##  ##   ##   ##  ##  ##  ##                                        |</text>
+    <text x="20" y="246" fill="#388bfd">|---<tspan fill="#f0c674" font-weight="bold">##--##</tspan>----<tspan fill="#e6edf3">##</tspan>---<tspan fill="#e6edf3">##--##</tspan>---<tspan fill="#e6edf3">##</tspan>---<tspan fill="#e6edf3">##--##</tspan>--<tspan fill="#e6edf3">##--##</tspan>----------------------------------------|</text>
+    <text x="20" y="264" fill="#e6edf3">|                  ##  ##   ##                                                         |</text>
+    <text x="20" y="282" fill="#30363d">|                                                                                      |</text>
+
+    <text x="20" y="308" fill="#8b949e">Font: <tspan fill="#e6edf3">Glyphfield Sans</tspan>  Gravity: <tspan fill="#8b949e">OFF</tspan>  Optical: <tspan fill="#7ee787">ON</tspan>  Energy: <tspan fill="#58a6ff">[            @#+==--:::..]</tspan> <tspan fill="#e6edf3">54.76</tspan></text>
+    <text x="20" y="328" fill="#8b949e">Selected: <tspan fill="#f0c674">'A' (#0)</tspan>  Mass: <tspan fill="#e6edf3">4.44</tspan>  Pair Kern: <tspan fill="#e6edf3">+0.00</tspan>  Optical Gap: <tspan fill="#e6edf3">0.00</tspan>  Ticks: <tspan fill="#e6edf3">12</tspan></text>
+    <text x="20" y="346" fill="#30363d">----------------------------------------------------------------------------------------</text>
+    <text x="20" y="368" fill="#7ee787"> Ready. Press '?' for shortcuts, Space for physics wave.</text>
+  </g>
+</svg>

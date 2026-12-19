@@ -1,0 +1,22 @@
+# Build artifacts
+build/
+dist/
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+glyphfield
+glyphfield_tests
+
+# IDE / OS
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Local runtime state / caches
+.glyphfield/
+*.tmp
+__pycache__/
